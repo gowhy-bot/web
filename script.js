@@ -1,0 +1,100 @@
+// GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
+const VIDEOS = [
+  {
+    n: "06", category: "sea", categoryLabel: "Sea",
+    title: "Inside an Aircraft Carrier: 0 to 265 km/h in Under 3 Seconds",
+    blurb: "Electromagnetic catapults, arresting wires, and a floating airfield that launches jets in under three seconds.",
+    thumb: "https://i.ytimg.com/vi/HKxdfl1XYfg/hqdefault.jpg",
+    url: "https://youtu.be/HKxdfl1XYfg",
+    shorts: null
+  },
+  {
+    n: "05", category: "space", categoryLabel: "Space",
+    title: "Inside a Space Station: 16 Sunrises Every Day",
+    blurb: "Life at 28,000 km/h: how the station recycles air and water, and why the crew sees sixteen sunrises a day.",
+    thumb: "https://i.ytimg.com/vi/K2VJtwMLS-A/hqdefault.jpg",
+    url: "https://youtu.be/K2VJtwMLS-A",
+    shorts: "https://youtube.com/shorts/rM-_b0Amslc"
+  },
+  {
+    n: "04", category: "space", categoryLabel: "Space",
+    title: "How a Rocket Engine Actually Works",
+    blurb: "650 kilograms of propellant a second, squeezed into 300 bar. Inside the most violent controlled explosion we fly.",
+    thumb: "https://i.ytimg.com/vi/fjL4qELCkNY/hqdefault.jpg",
+    url: "https://youtu.be/fjL4qELCkNY",
+    shorts: "https://youtube.com/shorts/xUkGT27t-kc"
+  },
+  {
+    n: "03", category: "air", categoryLabel: "Air",
+    title: "How a Helicopter Actually Flies",
+    blurb: "Blade tips at 800 km/h, a tail rotor fighting torque, and the autorotation trick that lands it with a dead engine.",
+    thumb: "https://i.ytimg.com/vi/zzvRKnmbJYY/hqdefault.jpg",
+    url: "https://youtu.be/zzvRKnmbJYY",
+    shorts: "https://youtube.com/shorts/Hg_hvuH9sBc"
+  },
+  {
+    n: "02", category: "sea", categoryLabel: "Sea",
+    title: "Why a Submarine Doesn't Get Crushed",
+    blurb: "Forty times surface pressure is trying to fold the hull. The pressure hull, ballast tanks, and trim system fight back.",
+    thumb: "https://i.ytimg.com/vi/HmM4JeV8PnA/hqdefault.jpg",
+    url: "https://youtu.be/HmM4JeV8PnA",
+    shorts: "https://youtube.com/shorts/PqY41xV3iAE"
+  },
+  {
+    n: "01", category: "air", categoryLabel: "Air",
+    title: "How a Jet Engine Actually Works",
+    blurb: "Ninety percent of the air never burns. Cut open the fan, compressor, combustor, and turbine to see where thrust comes from.",
+    thumb: "https://i.ytimg.com/vi/DfJ8d7fmqZg/hqdefault.jpg",
+    url: "https://youtu.be/DfJ8d7fmqZg",
+    shorts: "https://youtube.com/shorts/UGYSNoVwruU"
+  }
+];
+
+const grid = document.getElementById("grid");
+const empty = document.getElementById("empty");
+const searchInput = document.getElementById("search");
+let activeFilter = "all";
+
+function cardHTML(v) {
+  const shortsBtn = v.shorts
+    ? `<a href="${v.shorts}" target="_blank" rel="noopener">Watch the Short</a>`
+    : "";
+  return `
+  <article class="card">
+    <a class="thumb" href="${v.url}" target="_blank" rel="noopener" aria-label="Watch: ${v.title}">
+      <img src="${v.thumb}" alt="Thumbnail: ${v.title}" loading="lazy">
+      <span class="play" aria-hidden="true"><span>&#9654;</span></span>
+    </a>
+    <div class="card-body">
+      <span class="meta">Episode ${v.n} · ${v.categoryLabel}</span>
+      <h3><a href="${v.url}" target="_blank" rel="noopener">${v.title}</a></h3>
+      <p>${v.blurb}</p>
+      <div class="card-links">
+        <a href="${v.url}" target="_blank" rel="noopener">Watch video</a>
+        ${shortsBtn}
+      </div>
+    </div>
+  </article>`;
+}
+
+function render() {
+  const q = searchInput.value.trim().toLowerCase();
+  const shown = VIDEOS.filter(v => {
+    const inFilter = activeFilter === "all" || v.category === activeFilter;
+    const inSearch = !q || (v.title + " " + v.blurb + " " + v.categoryLabel).toLowerCase().includes(q);
+    return inFilter && inSearch;
+  });
+  grid.innerHTML = shown.map(cardHTML).join("");
+  empty.hidden = shown.length > 0;
+}
+
+document.querySelectorAll(".chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    document.querySelectorAll(".chip").forEach(c => c.classList.remove("is-active"));
+    chip.classList.add("is-active");
+    activeFilter = chip.dataset.filter;
+    render();
+  });
+});
+searchInput.addEventListener("input", render);
+render();

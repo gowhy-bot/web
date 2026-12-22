@@ -6,7 +6,7 @@ const VIDEOS = [
     blurb: "Electromagnetic catapults, arresting wires, and a floating airfield that launches jets in under three seconds.",
     thumb: "https://i.ytimg.com/vi/HKxdfl1XYfg/hqdefault.jpg",
     url: "https://youtu.be/HKxdfl1XYfg",
-    shorts: null
+    shorts: "https://youtube.com/shorts/yR0iYzPh-CE"
   },
   {
     n: "05", category: "space", categoryLabel: "Space",

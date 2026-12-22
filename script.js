@@ -1,6 +1,13 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "07", category: "science", categoryLabel: "Science",
+    title: "Inside an MRI Machine: 30,000x Earth's Magnet",
+    blurb: "No radiation, just a superconducting magnet frozen at −269°C, lining up the hydrogen atoms in your body and listening for their echoes.",
+    thumb: "https://i.ytimg.com/vi/RLBlyXqqEYY/hqdefault.jpg",
+    url: "https://youtu.be/RLBlyXqqEYY"
+  },
+  {
     n: "06", category: "sea", categoryLabel: "Sea",
     title: "Inside an Aircraft Carrier: 0 to 265 km/h in Under 3 Seconds",
     blurb: "Electromagnetic catapults, arresting wires, and a floating airfield that launches jets in under three seconds.",

@@ -5,7 +5,8 @@ const VIDEOS = [
     title: "Inside an MRI Machine: 30,000x Earth's Magnet",
     blurb: "No radiation, just a superconducting magnet frozen at −269°C, lining up the hydrogen atoms in your body and listening for their echoes.",
     thumb: "https://i.ytimg.com/vi/RLBlyXqqEYY/hqdefault.jpg",
-    url: "https://youtu.be/RLBlyXqqEYY"
+    url: "https://youtu.be/RLBlyXqqEYY",
+    shorts: "https://youtube.com/shorts/PaZUVDyhTvk"
   },
   {
     n: "06", category: "sea", categoryLabel: "Sea",

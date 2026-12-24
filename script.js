@@ -1,6 +1,13 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "09", category: "space", categoryLabel: "Space",
+    title: "Inside the James Webb Telescope: It Sees Back in Time",
+    blurb: "A gold mirror, a sunshield the size of a tennis court, and a camera chilled to −266°C — parked 1.5 million kilometres from Earth, catching infrared light from galaxies that lit up over 13 billion years ago.",
+    thumb: "https://i.ytimg.com/vi/SqpPssAHiug/hqdefault.jpg",
+    url: "https://youtu.be/SqpPssAHiug"
+  },
+  {
     n: "08", category: "earth", categoryLabel: "Earth",
     title: "Inside a Volcano: The Mountain Is a Pressure Cooker",
     blurb: "Rock melts at about 1,200°C under your feet — but what makes a volcano explode is not the fire. It is the gas, fizzing like soda in a shaken bottle.",

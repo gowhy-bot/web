@@ -1,6 +1,14 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "08", category: "earth", categoryLabel: "Earth",
+    title: "Inside a Volcano: The Mountain Is a Pressure Cooker",
+    blurb: "Rock melts at about 1,200°C under your feet — but what makes a volcano explode is not the fire. It is the gas, fizzing like soda in a shaken bottle.",
+    thumb: "https://i.ytimg.com/vi/e72R_oqn8qk/hqdefault.jpg",
+    url: "https://youtu.be/e72R_oqn8qk",
+    shorts: "https://youtube.com/shorts/I6COvytvw40"
+  },
+  {
     n: "07", category: "science", categoryLabel: "Science",
     title: "Inside an MRI Machine: 30,000x Earth's Magnet",
     blurb: "No radiation, just a superconducting magnet frozen at −269°C, lining up the hydrogen atoms in your body and listening for their echoes.",

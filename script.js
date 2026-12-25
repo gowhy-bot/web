@@ -5,7 +5,8 @@ const VIDEOS = [
     title: "Inside the James Webb Telescope: It Sees Back in Time",
     blurb: "A gold mirror, a sunshield the size of a tennis court, and a camera chilled to −266°C — parked 1.5 million kilometres from Earth, catching infrared light from galaxies that lit up over 13 billion years ago.",
     thumb: "https://i.ytimg.com/vi/SqpPssAHiug/hqdefault.jpg",
-    url: "https://youtu.be/SqpPssAHiug"
+    url: "https://youtu.be/SqpPssAHiug",
+    shorts: "https://youtube.com/shorts/teAnEE0w0Uc"
   },
   {
     n: "08", category: "earth", categoryLabel: "Earth",

@@ -1,11 +1,19 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "11", category: "body", categoryLabel: "Body",
+    title: "Inside Your Heart: 100,000 Beats a Day, No Rest",
+    blurb: "A fist-sized muscle that started beating before you were born and has not stopped since — four chambers, one-way valves, and its own electrical pacemaker, moving roughly five litres of blood a minute at rest.",
+    thumb: "https://i.ytimg.com/vi/rR12HAcQ3lI/hqdefault.jpg",
+    url: "https://youtu.be/rR12HAcQ3lI"
+  },
+  {
     n: "10", category: "home", categoryLabel: "Home",
     title: "Inside a Refrigerator: It Doesn't Make Cold, It Moves Heat",
     blurb: "Your fridge never manufactures cold. A sealed loop of refrigerant boils inside the freezer, gets squeezed hot by the compressor, and dumps your food's heat out the back into the kitchen.",
     thumb: "https://i.ytimg.com/vi/P3i_JrKqE7Y/hqdefault.jpg",
-    url: "https://youtu.be/P3i_JrKqE7Y"
+    url: "https://youtu.be/P3i_JrKqE7Y",
+    shorts: "https://youtube.com/shorts/xbWJ3x2y-U4"
   },
   {
     n: "09", category: "space", categoryLabel: "Space",

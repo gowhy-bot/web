@@ -5,7 +5,8 @@ const VIDEOS = [
     title: "Inside Your Heart: 100,000 Beats a Day, No Rest",
     blurb: "A fist-sized muscle that started beating before you were born and has not stopped since — four chambers, one-way valves, and its own electrical pacemaker, moving roughly five litres of blood a minute at rest.",
     thumb: "https://i.ytimg.com/vi/rR12HAcQ3lI/hqdefault.jpg",
-    url: "https://youtu.be/rR12HAcQ3lI"
+    url: "https://youtu.be/rR12HAcQ3lI",
+    shorts: "https://youtube.com/shorts/-okRPwQKY5A"
   },
   {
     n: "10", category: "home", categoryLabel: "Home",

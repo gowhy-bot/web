@@ -5,7 +5,8 @@ const VIDEOS = [
     title: "How a Drone Actually Flies: Four Motors, No Wings",
     blurb: "No wings, no tail, and no way to glide — stop the motors and it drops like a stone. Four brushless motors spinning in opposite pairs, corrected non-stop by its flight controller, turn controlled falling into flight.",
     thumb: "https://i.ytimg.com/vi/tij-uZberWg/hqdefault.jpg",
-    url: "https://youtu.be/tij-uZberWg"
+    url: "https://youtu.be/tij-uZberWg",
+    shorts: "https://youtube.com/shorts/tM95Jut1RVc"
   },
   {
     n: "11", category: "body", categoryLabel: "Body",

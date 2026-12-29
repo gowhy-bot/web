@@ -1,6 +1,21 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "14", category: "engineering", categoryLabel: "Engineering",
+    title: "Inside an Elevator: The Cable Is Not What Saves You",
+    blurb: "Cut the cable and it falls — that is the fear. But a modern elevator hangs from several steel ropes, balanced by a counterweight carrying the car plus about half its rated load, and if it ever overspeeds a governor triggers safety gear that wedges into the guide rails.",
+    thumb: "https://i.ytimg.com/vi/i-4pmTdvAcU/hqdefault.jpg",
+    url: "https://youtu.be/i-4pmTdvAcU"
+  },
+  {
+    n: "13", category: "energy", categoryLabel: "Energy",
+    title: "Inside a Nuclear Reactor: Steam From Split Atoms",
+    blurb: "Split atoms heat water to about 300°C — yet it never boils, held liquid by 155 bar of pressure. That sealed loop hands its heat to a second loop, and the steam that spins the turbine is just steam: the cooling-tower cloud is not smoke, and it is not radioactive.",
+    thumb: "https://i.ytimg.com/vi/9YZuhIgGH6c/hqdefault.jpg",
+    url: "https://youtu.be/9YZuhIgGH6c",
+    shorts: "https://youtube.com/shorts/QX5enQvI3kY"
+  },
+  {
     n: "12", category: "air", categoryLabel: "Air",
     title: "How a Drone Actually Flies: Four Motors, No Wings",
     blurb: "No wings, no tail, and no way to glide — stop the motors and it drops like a stone. Four brushless motors spinning in opposite pairs, corrected non-stop by its flight controller, turn controlled falling into flight.",

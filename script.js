@@ -1,6 +1,13 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "15", category: "engines", categoryLabel: "Engines",
+    title: "Inside a Diesel Engine: No Spark Plugs, Just Pressure",
+    blurb: "A diesel has no spark plugs — nothing lights the fuel. The piston squeezes air alone to roughly a sixteenth of its volume, heating it past 500°C, then an injector fires in a fine mist of diesel that ignites in the hot air itself.",
+    thumb: "https://i.ytimg.com/vi/gBTQTJ3k5LE/hqdefault.jpg",
+    url: "https://youtu.be/gBTQTJ3k5LE"
+  },
+  {
     n: "14", category: "engineering", categoryLabel: "Engineering",
     title: "Inside an Elevator: The Cable Is Not What Saves You",
     blurb: "Cut the cable and it falls — that is the fear. But a modern elevator hangs from several steel ropes, balanced by a counterweight carrying the car plus about half its rated load, and if it ever overspeeds a governor triggers safety gear that wedges into the guide rails.",

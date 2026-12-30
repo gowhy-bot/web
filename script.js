@@ -5,7 +5,8 @@ const VIDEOS = [
     title: "Inside an Elevator: The Cable Is Not What Saves You",
     blurb: "Cut the cable and it falls — that is the fear. But a modern elevator hangs from several steel ropes, balanced by a counterweight carrying the car plus about half its rated load, and if it ever overspeeds a governor triggers safety gear that wedges into the guide rails.",
     thumb: "https://i.ytimg.com/vi/i-4pmTdvAcU/hqdefault.jpg",
-    url: "https://youtu.be/i-4pmTdvAcU"
+    url: "https://youtu.be/i-4pmTdvAcU",
+    shorts: "https://youtube.com/shorts/B9EVe1KzkIc"
   },
   {
     n: "13", category: "energy", categoryLabel: "Energy",

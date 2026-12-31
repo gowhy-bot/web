@@ -1,11 +1,19 @@
 // GoWhy video catalog. Add a new object at the TOP of this list when a video airs.
 const VIDEOS = [
   {
+    n: "16", category: "engines", categoryLabel: "Engines",
+    title: "Inside an Electric Car Motor: 20,000 RPM, One Moving Part",
+    blurb: "No pistons, no crankshaft — one main assembly spins, in some designs past 20,000 rpm. The inverter turns battery DC into three-phase AC, copper stator windings make a rotating magnetic field, and the permanent-magnet rotor locks in step; lift off, and the same motor becomes a generator.",
+    thumb: "https://i.ytimg.com/vi/2hI6oTh56Zc/hqdefault.jpg",
+    url: "https://youtu.be/2hI6oTh56Zc"
+  },
+  {
     n: "15", category: "engines", categoryLabel: "Engines",
     title: "Inside a Diesel Engine: No Spark Plugs, Just Pressure",
     blurb: "A diesel has no spark plugs — nothing lights the fuel. The piston squeezes air alone to roughly a sixteenth of its volume, heating it past 500°C, then an injector fires in a fine mist of diesel that ignites in the hot air itself.",
     thumb: "https://i.ytimg.com/vi/gBTQTJ3k5LE/hqdefault.jpg",
-    url: "https://youtu.be/gBTQTJ3k5LE"
+    url: "https://youtu.be/gBTQTJ3k5LE",
+    shorts: "https://youtube.com/shorts/siXkIT9jAJI"
   },
   {
     n: "14", category: "engineering", categoryLabel: "Engineering",
